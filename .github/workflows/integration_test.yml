@@ -30,7 +30,9 @@ jobs:
       - name: Setup Supabase CLI
         uses: supabase/setup-cli@45a513f8c64c0bc8e0e3dfe572b5c95be85f6359 # v3.0.1
         with:
-          version: latest
+          # latest にしない: v3 は config.toml の [inbucket] を受け付けず supabase start が失敗する。
+          # v3 へ上げるときは [local_smtp] への書き換えと -x の inbucket → mailpit を同時に行う。
+          version: 2.122.1
 
       - name: Start Supabase
         run: supabase start -x studio,imgproxy,logflare,vector,realtime,edge-runtime,supavisor,inbucket
@@ -83,7 +85,9 @@ jobs:
       - name: Setup Supabase CLI
         uses: supabase/setup-cli@45a513f8c64c0bc8e0e3dfe572b5c95be85f6359 # v3.0.1
         with:
-          version: latest
+          # latest にしない: v3 は config.toml の [inbucket] を受け付けず supabase start が失敗する。
+          # v3 へ上げるときは [local_smtp] への書き換えと -x の inbucket → mailpit を同時に行う。
+          version: 2.122.1
 
       - name: Start Supabase
         run: supabase start -x studio,imgproxy,logflare,vector,realtime,edge-runtime,supavisor,inbucket
