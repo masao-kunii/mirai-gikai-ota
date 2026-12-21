@@ -45,6 +45,12 @@ const TARGETS: { sessionName: string; indexUrl: string }[] = [
     indexUrl:
       "https://www.city.ota.tokyo.jp/gikai/kugikai_katsudou/honkaigi/r_8/3teirei/index.html",
   },
+  {
+    // 会期 2026-11-26〜2026-12-07。
+    sessionName: "令和8年第4回定例会",
+    indexUrl:
+      "https://www.city.ota.tokyo.jp/gikai/kugikai_katsudou/honkaigi/r_8/4teirei/index.html",
+  },
 ];
 
 async function main() {
